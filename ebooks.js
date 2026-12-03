@@ -52,6 +52,50 @@ window.EBOOKS = [
   },
 
   {
+    id: "tiktok-rentable",
+    ordre: 0.5,
+    titre: "TikTok Rentable",
+    sousTitre: "La formation complète pour gagner de l'argent avec TikTok depuis l'Afrique",
+    categorie: "Marketing et ventes",
+    prix: 12500,
+    prixBarre: 15000,
+    lienChariow: "https://fitstznk.mychariow.shop/formation-rentable",
+    couverture: "couv-tiktok-rentable.webp",
+    couleurDos: "#14100c",
+    badge: "Nouveau",
+    accroche: "Tu passes des heures sur TikTok… et si TikTok commençait enfin à te rapporter de l'argent ?",
+    description:
+      "Beaucoup promettent de « monétiser » ton compte contre de l'argent. En réalité, le programme qui paie les vues n'est pas ouvert en Afrique francophone. Ce guide te montre ce qui marche vraiment, honnêtement et durablement, depuis l'Afrique.",
+    problemes: [
+      "Tu publies, mais tes vidéos ne décollent pas",
+      "On te propose de « monétiser » ton compte contre de l'argent",
+      "Tu ne sais pas comment transformer tes vues en revenus"
+    ],
+    benefices: [
+      "Les 6 sources de revenus accessibles depuis l'Afrique, dont 4 sans minimum d'abonnés",
+      "Choisir une niche qui attire des acheteurs",
+      "Écrire, tourner et monter des vidéos que les gens regardent jusqu'au bout",
+      "Vendre tes produits et tes services avec Mobile Money",
+      "Protéger ton compte et éviter les arnaques"
+    ],
+    inclus: [
+      "Le guide PDF de 58 pages, 18 chapitres",
+      "Des exercices pratiques à chaque étape",
+      "30 accroches et 50 idées de vidéos",
+      "10 prompts ChatGPT",
+      "Un plan d'action de 30 jours à cocher"
+    ],
+    contenu: ["Comprendre TikTok", "Créer ton compte et tes vidéos", "Les 6 sources de revenus", "Protéger ton compte", "Agir en 30 jours"],
+    pourQui: "Toute personne en Afrique francophone qui veut transformer TikTok en source de revenus, même en partant de zéro.",
+    mention: "Guide indépendant, non affilié à TikTok. Aucune promesse de gains garantis.",
+    faq: [
+      { q: "Dois-je avoir beaucoup d'abonnés pour commencer ?", r: "Non. Quatre des six sources de revenus présentées ne demandent aucun minimum d'abonnés." },
+      { q: "Ce guide va-t-il « monétiser » mon compte ?", r: "Non. Le programme qui paie les vues n'est pas ouvert en Afrique francophone. Le guide montre les méthodes qui marchent vraiment depuis l'Afrique." },
+      { q: "Ai-je besoin d'un ordinateur ?", r: "Non. Tout se fait avec un téléphone." }
+    ]
+  },
+
+  {
     id: "whatsapp-sales-system",
     ordre: 2,
     titre: "The WhatsApp Sales System",
