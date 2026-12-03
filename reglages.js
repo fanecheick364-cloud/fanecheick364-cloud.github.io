@@ -10,7 +10,7 @@ window.REGLAGES = {
   presentation:
     "Chez Digital Wisdom, nous croyons que le savoir est l'investissement le plus rentable. " +
     "Nos ebooks vous donnent des méthodes claires, des exercices et des plans d'action " +
-    "pour l'argent, l'intelligence artificielle, la famille, le couple et le bien-être, " +
+    "pour l'intelligence artificielle, le business, la vente en ligne, l'argent et la santé, " +
     "pensés pour l'Afrique francophone et sa diaspora.",
 
   // Lien complet de votre compte Instagram, par exemple : "https://www.instagram.com/votre_compte"

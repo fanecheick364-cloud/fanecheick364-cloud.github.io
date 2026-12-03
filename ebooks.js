@@ -14,164 +14,299 @@
    - ordre        : position dans la liste (1 = en premier)
    ===================================================================== */
 window.EBOOKS = [
-  {
-    id: "construire-au-pays",
+{
+    id: "chatgpt-mastery",
     ordre: 1,
-    titre: "Construire au pays sans se faire arnaquer",
-    sousTitre: "Le guide de la diaspora",
-    categorie: "Diaspora & immobilier",
-    prix: 15000,
-    prixBarre: null,
-    lienChariow: "https://fitstznk.mychariow.shop/construire-au-pays",
-    couverture: "couv-construire-au-pays.webp",
-    couleurDos: "#2a160b",
-    badge: "Bonus Excel inclus",
-    accroche: "Votre maison au pays mérite mieux que « quelqu'un de confiance ». Elle mérite une méthode.",
+    titre: "ChatGPT Mastery",
+    sousTitre: "Travailler et entreprendre avec l'intelligence artificielle",
+    categorie: "Intelligence artificielle",
+    prix: 4500,
+    prixBarre: 6900,
+    lienChariow: "https://fitstznk.mychariow.shop/prd_rcemyru4",
+    couverture: "couv-chatgpt-mastery.webp",
+    couleurDos: "#0b0f24",
+    badge: "200 prompts",
+    accroche: "Tout le monde parle de l'intelligence artificielle. Très peu savent vraiment s'en servir pour travailler mieux et gagner du temps.",
     description:
-      "Vérifier avant de payer, écrire avant de commencer, payer ce qui est fait, et séparer celui qui exécute de celui qui contrôle : ce guide vous donne la méthode complète, étape par étape, pensée pour ceux qui construisent à distance.",
+      "Un guide pratique en français pour utiliser ChatGPT au quotidien : rédiger, créer du contenu, trouver des idées et développer ton activité, avec 200 prompts prêts à copier et un plan d'action de 30 jours.",
     problemes: [
-      "L'argent envoyé chaque mois pour un chantier qui n'avance pas",
-      "Le terrain payé, puis réclamé par quelqu'un d'autre qui a « aussi des papiers »",
-      "Le promoteur qui encaisse des acomptes pour des villas qui ne sortent jamais de terre",
-      "La maison terminée, mais fissurée à la première saison des pluies"
+      "Tu utilises ChatGPT, mais les réponses restent vagues",
+      "Tu perds du temps sur des tâches que l'IA pourrait faire avec toi",
+      "Tu ne sais pas quoi demander, ni comment le demander"
     ],
     benefices: [
-      "Les 7 pièges qui ruinent les projets de la diaspora, et la parade contre chacun",
-      "Votre projet et votre budget en 3 enveloppes, sans oublier les frais cachés",
-      "Les papiers d'un terrain expliqués : titre foncier, bail, ACD, ADU, permis d'occuper, lettre d'attribution…",
-      "Un tableau des documents pour le Sénégal, la Côte d'Ivoire, le Cameroun et le Mali",
-      "Les 12 vérifications avant d'acheter un terrain, et les signaux d'alerte",
-      "Les 8 questions à poser à tout promoteur",
-      "Choisir et contrôler l'architecte, l'entrepreneur et le contrôleur indépendant",
-      "Lire et comparer des devis ligne par ligne",
-      "Le contrat qui vous protège et le paiement par étapes vérifiées",
-      "Envoyer l'argent sans jamais en perdre la trace",
-      "Suivre votre chantier depuis l'étranger : rapports, photos datées, vidéos en direct",
-      "Associer la famille sans conflit, et que faire si les choses tournent mal"
+      "Écrire des demandes claires pour obtenir des réponses utiles",
+      "Utiliser l'IA pour rédiger, créer du contenu et trouver des idées",
+      "Intégrer l'IA dans ton travail au quotidien",
+      "Vérifier les faits et les chiffres produits par l'IA"
     ],
     inclus: [
-      "Le guide complet : 79 pages, 15 chapitres",
-      "10 checklists imprimables",
-      "8 messages types prêts à copier",
-      "Un plan d'action de 90 jours",
-      "Bonus : le tableau Excel de suivi de chantier"
-    ],
-    contenu: [
-      "Introduction · Le rêve, et pourquoi il tourne si souvent au cauchemar",
-      "1 · Les 7 pièges qui ruinent les projets de la diaspora",
-      "2 · Définir son projet et son budget avant de dépenser un franc",
-      "3 · Comprendre les papiers d'un terrain",
-      "4 · Acheter un terrain : les 12 vérifications",
-      "5 · Acheter auprès d'un promoteur ou dans un lotissement",
-      "6 · Constituer une équipe fiable",
-      "7 · Les plans, les études et le permis",
-      "8 · Lire et comparer les devis",
-      "9 · Le contrat et le paiement par étapes",
-      "10 · Envoyer l'argent sans perdre sa trace",
-      "11 · Suivre son chantier depuis l'étranger",
-      "12 · Les étapes du chantier et les contrôles qualité",
-      "13 · La famille, la confiance et les conflits",
-      "14 · Quand les choses tournent mal",
-      "15 · Après la construction : réception, location et entretien",
-      "Conclusion · Votre plan d'action en 90 jours",
-      "Annexes · Checklists, messages types, questions aux professionnels, glossaire"
+      "Le guide PDF",
+      "200 prompts prêts à copier",
+      "Un plan d'action de 30 jours"
     ],
     pourQui:
-      "Toute personne qui vit loin de son pays et veut acheter un terrain, faire construire ou sécuriser un chantier déjà commencé. La méthode est valable dans toute l'Afrique francophone.",
+      "Salariés, entrepreneurs, freelances, étudiants : toute personne qui veut se servir de ChatGPT pour travailler plus vite.",
     mention:
-      "Guide éducatif : il ne remplace pas l'avis d'un notaire, d'un avocat, d'un architecte ou d'un ingénieur. Informations par pays vérifiées en novembre 2026.",
-    faq: [
-      { q: "Mon projet est au Togo, au Bénin, en Guinée ou au Burkina Faso. Le guide m'est-il utile ?", r: "Oui. La méthode (vérifications, équipe, devis, contrat, paiements, suivi à distance) est valable partout. Pour les pays qui ne figurent pas dans le tableau détaillé, le chapitre 3 vous donne les 3 questions exactes à poser à un notaire pour connaître les règles locales." },
-      { q: "J'ai déjà acheté mon terrain et mon chantier a commencé. Est-ce trop tard ?", r: "Non. Le chapitre 4 vous permet de vérifier votre terrain après coup, et les chapitres 9 à 12 vous aident à remettre de l'ordre dans un chantier en cours : contrat, paiements par étapes, rapport hebdomadaire et contrôle indépendant." },
-      { q: "Le guide remplace-t-il un notaire ou un architecte ?", r: "Non, et il ne le prétend pas. Il vous apprend à bien les choisir, à leur poser les bonnes questions et à contrôler leur travail, pour éviter des erreurs qui peuvent coûter des millions." },
-      { q: "Comment ouvrir le tableau Excel sur mon téléphone ?", r: "Avec l'application gratuite Microsoft Excel, ou avec Google Sheets (importez le fichier dans Google Drive). Toutes les formules fonctionnent sur ordinateur et sur téléphone." },
-      { q: "Comment vais-je recevoir le guide ?", r: "Juste après le paiement, vous pouvez télécharger le PDF et le tableau Excel. Vous recevez aussi un e-mail avec le lien de téléchargement." }
-    ]
+      "L'intelligence artificielle peut se tromper : vérifie toujours les faits et les chiffres qu'elle produit."
   },
 
   {
-    id: "arreter-de-trop-penser",
+    id: "whatsapp-sales-system",
     ordre: 2,
-    titre: "Arrêter de trop penser",
-    sousTitre: "La méthode en 21 jours pour calmer ton mental",
-    categorie: "Bien-être",
-    prix: 5000,
-    prixBarre: null,
-    lienChariow: "https://fitstznk.mychariow.shop/arreter-de-trop-penser",
-    couverture: "couv-arreter-de-trop-penser.webp",
-    couleurDos: "#10142a",
-    badge: "Carnet offert",
-    accroche: "Ta tête rejoue tout en boucle ? Ce n'est pas un défaut. C'est une habitude, et elle se désapprend.",
+    titre: "The WhatsApp Sales System",
+    sousTitre: "Vendre avec WhatsApp Business et l'intelligence artificielle",
+    categorie: "Marketing & ventes",
+    prix: 6900,
+    prixBarre: 9900,
+    lienChariow: "https://fitstznk.mychariow.shop/prd_e1i0jeav",
+    couverture: "couv-whatsapp-sales-system.webp",
+    couleurDos: "#04241a",
+    badge: "50 messages prêts",
+    accroche: "Transforme ton WhatsApp en vrai canal de vente.",
     description:
-      "Il est 1 heure du matin. Tu devrais dormir, mais ta tête rejoue la conversation de l'après-midi et imagine le pire pour demain. Des outils simples, issus des thérapies cognitives et comportementales (TCC), permettent de désapprendre cette habitude.",
+      "Une méthode pas à pas pour configurer WhatsApp Business comme un professionnel, présenter tes produits, relancer sans déranger et conclure plus de ventes avec l'aide de l'intelligence artificielle.",
     problemes: [
-      "Les mêmes pensées tournent en boucle, surtout le soir",
-      "Tu imagines le pire pour des choses qui ne sont pas encore arrivées",
-      "Une décision te prend des semaines",
-      "Le regard des autres et les conversations rejouées te fatiguent"
+      "Ton profil WhatsApp Business ne donne pas confiance",
+      "Les clients demandent le prix puis disparaissent",
+      "Tu ne sais pas comment relancer sans déranger"
     ],
     benefices: [
-      "Pourquoi ton cerveau tourne en boucle, et le moment exact où tu peux l'arrêter",
-      "Sortir les pensées de ta tête : vidange mentale, écriture, défusion",
-      "Le rendez-vous des soucis : l'outil le plus étudié contre l'inquiétude",
-      "Trier tes soucis : problème réel, hypothétique ou hors de ton contrôle",
-      "Vérifier tes pensées : les 8 pièges du cerveau et les 5 questions de recul",
-      "Passer du « pourquoi » au « comment »",
-      "Calmer le corps pour calmer la tête : respiration, relaxation, ancrage",
-      "Décider sans tourner en rond (règle des 10/10/10)",
-      "La nuit, quand les pensées empêchent de dormir",
-      "Téléphone, réseaux sociaux et comparaison"
+      "Configurer ton profil WhatsApp Business pendant la lecture",
+      "Des messages prêts à copier pour présenter, relancer et conclure",
+      "Utiliser ChatGPT pour écrire tes textes de vente",
+      "Appliquer la méthode jour après jour pendant 30 jours"
     ],
     inclus: [
-      "Le livre : 60 pages, 16 chapitres",
-      "31 techniques et exercices courts, dont 15 exercices guidés",
-      "Un programme de 21 jours (10 à 25 minutes par jour)",
-      "Une fiche SOS à garder dans ton téléphone",
-      "30 questions pour prendre du recul",
-      "Bonus : le carnet imprimable de 21 jours (32 pages)"
-    ],
-    contenu: [
-      "Introduction · Ton cerveau n'est pas cassé",
-      "1 · Trop penser : ce que c'est vraiment",
-      "2 · Pourquoi ton cerveau tourne en boucle",
-      "3 · Ton diagnostic : le journal des boucles",
-      "4 · Outil 1 : sortir les pensées de ta tête",
-      "5 · Outil 2 : le rendez-vous des soucis",
-      "6 · Outil 3 : le tri des soucis",
-      "7 · Outil 4 : vérifier tes pensées",
-      "8 · Outil 5 : passer du « pourquoi » au « comment »",
-      "9 · Outil 6 : calmer le corps pour calmer la tête",
-      "10 · Outil 7 : revenir au présent",
-      "11 · Décider sans tourner en rond",
-      "12 · Le regard des autres et les conversations rejouées",
-      "13 · La nuit, quand les pensées empêchent de dormir",
-      "14 · Téléphone, réseaux sociaux et comparaison",
-      "15 · L'argent, la famille, l'avenir : les grandes inquiétudes",
-      "16 · Ton programme de 21 jours",
-      "Conclusion · Garder le cap après 21 jours",
-      "Annexes · La fiche SOS, 30 questions pour prendre du recul, pour aller plus loin"
+      "Le guide PDF",
+      "50 messages prêts à copier",
+      "100 prompts ChatGPT",
+      "Un plan d'action de 30 jours"
     ],
     pourQui:
-      "Étudiants, jeunes actifs, parents, entrepreneurs : toute personne dont la tête « ne s'arrête pas » et qui veut retrouver de la clarté, du calme et de l'énergie.",
+      "Commerçants, vendeurs en ligne et prestataires de services qui vendent déjà, ou veulent vendre, par WhatsApp."
+  },
+
+  {
+    id: "zero-to-online-business",
+    ordre: 3,
+    titre: "Zero to Online Business",
+    sousTitre: "Lancer son premier business en ligne sans capital",
+    categorie: "Business",
+    prix: 5900,
+    prixBarre: 8900,
+    lienChariow: "https://fitstznk.mychariow.shop/prd_zuwmmrpu",
+    couverture: "couv-zero-to-online-business.webp",
+    couleurDos: "#120c24",
+    badge: "50 idées de business",
+    accroche: "Tu veux lancer une activité en ligne, mais tu ne sais pas par où commencer ?",
+    description:
+      "Trop d'idées, pas assez de capital, peur de perdre ton argent, promesses miracles partout : cette formation te donne une méthode claire et honnête, en 5 étapes, pour les débutants d'Afrique francophone et d'ailleurs.",
+    problemes: [
+      "Trop d'idées et aucune par laquelle commencer",
+      "Pas de capital à investir",
+      "La peur de perdre ton argent et de tomber dans une arnaque"
+    ],
+    benefices: [
+      "Comprendre comment fonctionne réellement un business en ligne, et repérer les arnaques",
+      "Choisir une idée réaliste, un marché et une niche en analysant la concurrence",
+      "Construire une offre honnête, un prix juste et un modèle sans stock",
+      "Vendre grâce aux réseaux sociaux et à un système de vente simple",
+      "Piloter tes revenus et tes dépenses et éviter les 15 erreurs des débutants"
+    ],
+    inclus: [
+      "La formation PDF de 63 pages, 15 modules",
+      "15 exercices d'application",
+      "50 idées de business en ligne",
+      "Un modèle de business plan",
+      "Une checklist de lancement",
+      "Un calendrier de publication de 30 jours"
+    ],
+    contenu: ["Comprendre", "Choisir", "Construire", "Vendre", "Piloter"],
+    pourQui: "Débutants qui veulent lancer une première activité en ligne avec peu ou pas de capital.",
     mention:
-      "Ce livre est un outil d'auto-assistance. Il ne remplace pas un médecin ou un psychologue, et il t'indique clairement quand consulter.",
-    faq: [
-      { q: "Est-ce que ça marche vraiment ?", r: "Les outils du livre viennent des thérapies cognitives et comportementales (report des inquiétudes, résolution de problèmes, vérification des pensées, pensée concrète, relaxation), dont l'efficacité a été étudiée. Mais un livre ne fait rien tout seul : ce qui compte, c'est de pratiquer un peu chaque jour. C'est pour cela que le programme de 21 jours et le carnet sont inclus." },
-      { q: "Combien de temps faut-il par jour ?", r: "Entre 10 et 25 minutes par jour pendant le programme. Certains outils (respiration, fiche SOS) prennent moins de 2 minutes." },
-      { q: "Je dors mal à cause de mes pensées. Le livre peut-il m'aider ?", r: "Un chapitre entier est consacré à la nuit : fermer la journée, les règles du lit, que faire quand une pensée arrive à 3 heures du matin. Si tu dors mal depuis plusieurs semaines, le livre t'explique aussi quand consulter un médecin." },
-      { q: "Est-ce que ce livre remplace un psychologue ?", r: "Non. Il t'aide à gérer les ruminations et les inquiétudes du quotidien. Si tes pensées t'empêchent de vivre normalement, ou si tu as des idées de te faire du mal, le livre t'indique de consulter sans attendre, avec des numéros d'aide." },
-      { q: "Comment vais-je recevoir le livre ?", r: "Juste après le paiement, tu peux télécharger le livre et le carnet. Tu reçois aussi un e-mail avec le lien." }
-    ]
+      "Aucune promesse de revenus garantis : les risques, les investissements éventuels et le travail nécessaire sont expliqués clairement."
+  },
+
+  {
+    id: "freelance-starter-pro",
+    ordre: 4,
+    titre: "Freelance Starter Pro",
+    sousTitre: "Lancer son activité freelance et trouver ses premiers clients",
+    categorie: "Business",
+    prix: 5000,
+    prixBarre: 7900,
+    lienChariow: "https://fitstznk.mychariow.shop/prd_pg94ydel",
+    couverture: "couv-freelance-starter-pro.webp",
+    couleurDos: "#0f1430",
+    badge: "5 bonus inclus",
+    accroche: "Tu as des compétences, mais pas encore de clients ?",
+    description:
+      "Profil peu convaincant, propositions génériques, prix trop bas, clients qui ne paient pas : la plupart des débutants abandonnent faute de méthode. Cette formation te guide en 5 étapes jusqu'à tes premiers clients.",
+    problemes: [
+      "Ton profil ne convainc pas",
+      "Tes propositions restent sans réponse",
+      "Tu fixes des prix trop bas, ou tes clients ne paient pas"
+    ],
+    benefices: [
+      "Choisir ta spécialité et construire une offre claire",
+      "Créer un portfolio honnête et un profil qui convainc",
+      "Trouver des clients sur les plateformes (Upwork, Fiverr, Malt…) et par prospection directe",
+      "Fixer tes tarifs, négocier, t'organiser et fidéliser",
+      "Suivre un plan de développement sur 30 jours"
+    ],
+    inclus: [
+      "La formation PDF de 53 pages, 15 modules",
+      "15 exercices d'application",
+      "30 messages de prospection",
+      "20 propositions commerciales",
+      "10 modèles de présentation professionnelle",
+      "Un modèle de portfolio",
+      "Une checklist pour décrocher tes premières missions"
+    ],
+    contenu: ["Comprendre", "Se préparer", "Trouver des clients", "Bien travailler", "Agir"],
+    pourQui: "Toute personne qui a une compétence à vendre et veut décrocher ses premières missions en freelance.",
+    mention: "Formation honnête : aucune promesse de revenus."
+  },
+
+  {
+    id: "mega-pack",
+    ordre: 7,
+    titre: "Mega Pack",
+    sousTitre: "50 formations business en ligne + 8 bonus",
+    categorie: "Business",
+    prix: 3999,
+    prixBarre: 6000,
+    lienChariow: "https://fitstznk.mychariow.shop/prd_c5krg86x",
+    couverture: "couv-mega-pack.webp",
+    couleurDos: "#0d0b07",
+    badge: "50 formations",
+    accroche: "Tu veux lancer ton business en ligne, mais tu ne sais pas par où commencer ?",
+    description:
+      "50 formations structurées, pensées pour les débutants et les entrepreneurs francophones, réunies au même endroit pour apprendre des compétences concrètes et les appliquer pas à pas.",
+    benefices: [
+      "Intelligence artificielle et ChatGPT",
+      "Business en ligne, e-commerce et dropshipping",
+      "Marketing digital et marketing WhatsApp",
+      "TikTok, Instagram, publicité Facebook et Google",
+      "Freelance, création d'e-books et revenus digitaux"
+    ],
+    inclus: [
+      "50 cours PDF de 11 à 15 pages",
+      "Un cahier d'exercices et un projet final par formation",
+      "Les scripts et les diapositives des formations",
+      "500 prompts ChatGPT pour entrepreneurs",
+      "100 idées de business en ligne",
+      "Un plan d'action de 30 jours"
+    ],
+    pourQui: "Débutants et entrepreneurs francophones qui veulent se former à plusieurs compétences du business en ligne.",
+    mention:
+      "Aucun revenu n'est promis : tes résultats dépendent de ton travail et de ton marché. Le pack contient les scripts et diapositives des formations vidéo, pas de vidéos tournées."
+  },
+
+  {
+    id: "pack-vendeur-pro",
+    ordre: 8,
+    titre: "Pack Vendeur Pro",
+    sousTitre: "30 modèles pour vendre sur WhatsApp et TikTok",
+    categorie: "Marketing & ventes",
+    prix: 5000,
+    prixBarre: 7000,
+    lienChariow: "https://fitstznk.mychariow.shop/prd_wq0ldkx8",
+    couverture: "couv-pack-vendeur-pro.webp",
+    couleurDos: "#1a0f05",
+    badge: "Sans Canva ni abonnement",
+    accroche: "Présente tes produits comme une vraie marque, sans designer et sans abonnement.",
+    description:
+      "Un studio de 30 modèles personnalisables (textes, photos, couleurs, prix) avec export PNG haute résolution. Il fonctionne hors ligne, sur ordinateur et sur téléphone.",
+    benefices: [
+      "Renseigner ta boutique une seule fois",
+      "Choisir un modèle, changer le texte, le prix et la photo",
+      "Exporter en PNG et publier"
+    ],
+    inclus: [
+      "8 statuts WhatsApp",
+      "8 posts réseaux sociaux",
+      "6 publicités produit",
+      "4 bannières",
+      "4 catalogues et menus avec prix",
+      "20 prompts IA en français",
+      "Un tutoriel de 5 minutes"
+    ],
+    pourQui: "Vendeurs sur WhatsApp, boutiques en ligne, créateurs TikTok : mode, parfums, cosmétiques, accessoires, alimentation et services.",
+    mention:
+      "Les modèles contiennent des exemples fictifs à remplacer par tes informations. Ils se personnalisent dans le Studio ; ils ne sont pas fournis en fichiers Canva ou Photoshop."
+  },
+
+  {
+    id: "tension-diabete",
+    ordre: 11,
+    titre: "Tension & Diabète",
+    sousTitre: "Le guide de prévention pour toute la famille",
+    categorie: "Santé",
+    prix: 9900,
+    prixBarre: 14000,
+    lienChariow: "https://fitstznk.mychariow.shop/prd_g74yy4np",
+    couverture: "couv-tension-diabete.webp",
+    couleurDos: "#2a0b12",
+    badge: "5 bonus inclus",
+    accroche: "Votre tension ? Votre glycémie ? La plupart des gens ne les connaissent pas.",
+    description:
+      "L'hypertension et le diabète avancent souvent sans symptôme pendant des années, alors qu'ils se dépistent facilement et se préviennent en grande partie. Un guide conçu pour les familles d'Afrique francophone, en 4 étapes.",
+    benefices: [
+      "Comprendre ce qui se passe dans le corps et les chiffres à connaître",
+      "Reconnaître les signes d'alerte, savoir où et quand se faire contrôler",
+      "Prévenir avec l'alimentation, le sel caché, le sucre et l'activité physique",
+      "Bien suivre un traitement et reconnaître les urgences"
+    ],
+    inclus: [
+      "Le guide PDF de 41 pages, 13 modules",
+      "Des exercices pratiques",
+      "Un plan d'action de 30 jours",
+      "Un carnet de suivi tension et glycémie",
+      "10 idées de repas locaux",
+      "Les questions à poser au médecin",
+      "Une checklist « foyer en bonne santé »"
+    ],
+    contenu: ["Comprendre", "Dépister", "Prévenir", "Agir"],
+    pourQui: "Familles qui veulent protéger leur santé, et personnes qui veulent mieux comprendre la tension et le diabète.",
+    mention:
+      "Guide d'information et de prévention basé sur les données de l'OMS et de la FID. Il ne remplace pas une consultation médicale."
+  },
+
+  {
+    id: "ultimate-web-pack",
+    ordre: 12,
+    titre: "Ultimate Web Pack",
+    sousTitre: "10 sites web professionnels prêts à l'emploi",
+    categorie: "Outils",
+    prix: 8000,
+    prixBarre: null,
+    lienChariow: "https://fitstznk.mychariow.shop/prd_a6f8nfn2",
+    couverture: "couv-ultimate-web-pack.webp",
+    couleurDos: "#071522",
+    badge: "",
+    accroche: "Créez un site web professionnel sans partir de zéro.",
+    description:
+      "Dix modèles de sites à personnaliser, adaptés au mobile et à l'ordinateur, avec un guide d'installation en français.",
+    inclus: [
+      "10 modèles : boutique, restaurant, immobilier, portfolio, agence digitale, fitness, beauté, éducation, voyage, landing page SaaS",
+      "Fichiers HTML, CSS et JavaScript",
+      "Guide d'installation en français"
+    ],
+    pourQui: "Entrepreneurs, freelances, débutants et agences digitales.",
+    mention:
+      "Hébergement et nom de domaine non inclus. Les formulaires et le panier nécessitent une configuration supplémentaire."
   },
 
   {
     id: "revenus-ia",
-    ordre: 3,
+    ordre: 5,
     titre: "Revenus & IA",
     sousTitre: "Le guide complet pour créer tes revenus avec ChatGPT et l'intelligence artificielle",
     categorie: "Intelligence artificielle",
     prix: 5000,
-    prixBarre: null,
+    prixBarre: 8000,
     lienChariow: "https://fitstznk.mychariow.shop/revenus-ia",
     couverture: "couv-revenus-ia.webp",
     couleurDos: "#0b0f24",
@@ -232,53 +367,8 @@ window.EBOOKS = [
   },
 
   {
-    id: "obtenir-le-pack-complet",
-    ordre: 4,
-    type: "pack",
-    titre: "Pack IA",
-    sousTitre: "L'IA qui paie + Revenus & IA",
-    categorie: "Intelligence artificielle",
-    prix: 7000,
-    prixBarre: 9000,
-    lienChariow: "https://fitstznk.mychariow.shop/obtenir-le-pack-complet",
-    couverture: "couv-revenus-ia.webp",
-    couverturesPack: ["couv-ia-qui-paie.webp", "couv-revenus-ia.webp"],
-    couleurDos: "#0b0f24",
-    badge: "Offre groupée",
-    accroche: "Le duo complet pour apprendre à créer des revenus avec l'intelligence artificielle, du premier client à la stratégie à long terme.",
-    description:
-      "Commence par « L'IA qui paie » pour démarrer vite avec des services simples à vendre, puis passe à « Revenus & IA » pour aller plus loin. Les 2 livres sont téléchargeables immédiatement.",
-    problemes: [
-      "Tu veux démarrer vite, avec des services simples à vendre autour de toi",
-      "Tu veux aussi construire une activité durable avec l'IA"
-    ],
-    benefices: [
-      "L'IA qui paie (démarrer vite) : 30 services à vendre avec ChatGPT, 40 prompts prêts à copier, les prix en FCFA et un plan d'action de 14 jours",
-      "Revenus & IA (aller plus loin) : 13 chapitres pour maîtriser l'IA et choisir ton modèle de revenus, 60 prompts et un plan de 30 jours",
-      "Tu économises 2 000 FCFA par rapport à l'achat des deux livres séparément"
-    ],
-    inclus: [
-      "L'IA qui paie : guide de 31 pages",
-      "Revenus & IA : livre de 43 pages, 13 chapitres",
-      "40 + 60 prompts prêts à copier",
-      "Un plan de 14 jours, puis un plan de 30 jours"
-    ],
-    contenu: [],
-    pourQui:
-      "Toute personne qui veut apprendre à créer des revenus avec l'IA, du premier client à la stratégie à long terme, même sans connaissances en informatique.",
-    mention:
-      "Aucun revenu n'est garanti : ces guides te donnent une méthode, tes résultats dépendent de ton travail.",
-    faq: [
-      { q: "Quelle est la différence entre les deux livres ?", r: "L'IA qui paie est un guide de démarrage rapide centré sur les services locaux. Revenus & IA est le guide complet : freelance, produits numériques, contenu et stratégie." },
-      { q: "Je n'y connais rien en informatique, est-ce pour moi ?", r: "Oui. Les deux livres partent de zéro. Si tu sais utiliser WhatsApp, tu peux les appliquer." },
-      { q: "Faut-il payer des abonnements ?", r: "Non. Tous les outils présentés ont une version gratuite suffisante pour commencer." },
-      { q: "Comment je reçois les livres ?", r: "Immédiatement après le paiement, sur la page de confirmation et par e-mail." }
-    ]
-  },
-
-  {
     id: "ia-qui-paie",
-    ordre: 5,
+    ordre: 6,
     titre: "L'IA qui paie",
     sousTitre: "30 services à vendre avec ChatGPT depuis ton téléphone",
     categorie: "Intelligence artificielle",
@@ -333,7 +423,7 @@ window.EBOOKS = [
 
   {
     id: "independance-argent",
-    ordre: 6,
+    ordre: 9,
     titre: "Libre financièrement",
     sousTitre: "Gérer, épargner, multiplier tes revenus et construire ton indépendance",
     categorie: "Argent",
@@ -401,7 +491,7 @@ window.EBOOKS = [
 
   {
     id: "argent-sous-controle",
-    ordre: 7,
+    ordre: 10,
     titre: "Mon argent sous contrôle",
     sousTitre: "Le système budget 30 jours + tableau Excel",
     categorie: "Argent",
@@ -456,137 +546,6 @@ window.EBOOKS = [
       { q: "Ça marche avec un petit salaire ?", r: "Oui, le guide a été pensé pour ça. Les exemples partent d'un revenu de 150 000 FCFA et la méthode s'adapte à tous les montants." },
       { q: "J'utilise une autre monnaie, c'est adapté ?", r: "La méthode fonctionne partout. Dans le tableau, il suffit de changer le symbole de la devise." },
       { q: "Comment je reçois les fichiers ?", r: "Juste après le paiement, sur la page de confirmation et par e-mail." }
-    ]
-  },
-
-  {
-    id: "elever-sans-crier",
-    ordre: 8,
-    titre: "Élever sans crier",
-    sousTitre: "Éduquer son enfant intelligemment, de 0 à 15 ans",
-    categorie: "Famille & couple",
-    prix: 4000,
-    prixBarre: null,
-    lienChariow: "https://fitstznk.mychariow.shop/elever-sans-crier",
-    couverture: "couv-elever-sans-crier.webp",
-    couleurDos: "#0b2129",
-    badge: "",
-    accroche: "Tu cries, tu menaces, tu répètes dix fois la même chose… et rien ne change ? Tu n'es pas seul.",
-    description:
-      "Personne ne nous apprend à être parent. Pourtant, il existe des méthodes simples pour éduquer avec fermeté et bienveillance, sans cris ni coups.",
-    problemes: [
-      "Tu répètes dix fois la même chose sans être écouté",
-      "Les colères et les crises te dépassent",
-      "Tu ne veux plus crier ni frapper, mais tu ne sais pas comment faire autrement",
-      "Les écrans et l'adolescence t'inquiètent"
-    ],
-    benefices: [
-      "Comprendre le cerveau de ton enfant (et pourquoi il fait des crises)",
-      "Les grandes étapes du développement de 0 à 15 ans",
-      "Le lien affectif et le « temps spécial » de 15 minutes",
-      "Construire sa confiance en lui",
-      "Accompagner les colères et les émotions",
-      "Poser des limites efficaces sans crier ni frapper",
-      "Parler pour que ton enfant écoute",
-      "Autonomie et responsabilités selon l'âge",
-      "Réussite scolaire et goût de la lecture",
-      "Les écrans : règles et sécurité en ligne",
-      "L'adolescence sans rupture",
-      "Protéger ton enfant (harcèlement, abus, santé)"
-    ],
-    inclus: [
-      "Un livre de 35 pages, 14 chapitres",
-      "Des exercices et des outils pratiques dans chaque chapitre",
-      "Un plan de 30 jours"
-    ],
-    contenu: [
-      "Introduction · Le plus beau métier du monde, sans mode d'emploi",
-      "1 · Comprendre le cerveau de l'enfant",
-      "2 · Les grandes étapes du développement",
-      "3 · Le lien, fondation de tout",
-      "4 · Construire sa confiance en lui",
-      "5 · Accompagner les émotions",
-      "6 · Poser des limites sans crier ni frapper",
-      "7 · Parler pour que l'enfant écoute",
-      "8 · Autonomie et responsabilités",
-      "9 · Réussite scolaire et goût d'apprendre",
-      "10 · Les écrans",
-      "11 · Transmettre des valeurs",
-      "12 · L'adolescence",
-      "13 · Protéger son enfant",
-      "14 · Prendre soin de toi, parent"
-    ],
-    pourQui: "Pour les mamans, les papas, les grands-parents et tous ceux qui élèvent un enfant.",
-    mention: "",
-    faq: [
-      { q: "Pour quel âge est ce livre ?", r: "De la naissance à 15 ans, avec des repères adaptés à chaque âge." },
-      { q: "Éduquer sans frapper, ce n'est pas tout laisser faire ?", r: "Non. Le livre enseigne la fermeté bienveillante : des règles claires, des routines et des conséquences logiques appliquées avec calme." },
-      { q: "Est-ce adapté à notre culture ?", r: "Oui. Le livre respecte les valeurs familiales, la place des grands-parents et de la famille élargie, et t'aide à transmettre tes propres valeurs." },
-      { q: "Comment je reçois le livre ?", r: "Immédiatement après le paiement, sur la page de confirmation et par e-mail." }
-    ]
-  },
-
-  {
-    id: "amour-qui-dure",
-    ordre: 9,
-    titre: "Un amour qui dure",
-    sousTitre: "Le guide pour réussir son mariage",
-    categorie: "Famille & couple",
-    prix: 4000,
-    prixBarre: null,
-    lienChariow: "https://fitstznk.mychariow.shop/amour-qui-dure",
-    couverture: "couv-amour-qui-dure.webp",
-    couleurDos: "#2a0b18",
-    badge: "",
-    accroche: "Vous vous aimez… mais les disputes reviennent, les silences s'installent et la fatigue prend le dessus ?",
-    description:
-      "Beaucoup de couples ne se séparent pas parce qu'ils ont cessé de s'aimer, mais parce qu'ils n'ont jamais appris à s'aimer au quotidien. Bonne nouvelle : cela s'apprend.",
-    problemes: [
-      "Les mêmes disputes reviennent",
-      "Les silences s'installent",
-      "L'argent, la belle-famille ou le téléphone créent des tensions",
-      "La fatigue et le quotidien éteignent la complicité"
-    ],
-    benefices: [
-      "Les 4 piliers d'un couple solide et le « compte émotionnel »",
-      "Communiquer vraiment : l'écoute active et la formule en « je »",
-      "Se disputer sans se détruire : les 4 comportements à bannir et l'art de la réparation",
-      "Parler d'argent dans le couple sans conflit",
-      "Gérer la famille et les belles-familles avec respect et fermeté",
-      "Garder la tendresse et la complicité au fil des années",
-      "Partager les tâches et la charge mentale",
-      "Devenir parents sans perdre le couple",
-      "La confiance, la jalousie et le téléphone",
-      "Traverser les grandes crises, pardonner et reconstruire"
-    ],
-    inclus: [
-      "Un livre de 33 pages, 13 chapitres",
-      "Des exercices à faire à deux dans chaque chapitre",
-      "Un plan de 30 jours pour votre couple"
-    ],
-    contenu: [
-      "Introduction · L'amour se construit",
-      "1 · Les fondations d'un couple solide",
-      "2 · Se connaître pour mieux aimer",
-      "3 · Communiquer vraiment",
-      "4 · Traverser les conflits sans se détruire",
-      "5 · L'argent dans le couple",
-      "6 · Familles et belles-familles",
-      "7 · Garder la flamme",
-      "8 · Partager la vie quotidienne",
-      "9 · Devenir parents sans perdre le couple",
-      "10 · Confiance, jalousie et téléphones",
-      "11 · Traverser les grandes crises",
-      "12 · Pardonner et reconstruire",
-      "13 · Les rituels d'un couple heureux"
-    ],
-    pourQui: "Pour les fiancés, les jeunes mariés et les couples qui veulent se retrouver.",
-    mention: "",
-    faq: [
-      { q: "Faut-il le lire à deux ?", r: "C'est l'idéal, mais pas obligatoire. Un seul conjoint qui change sa façon de communiquer change déjà beaucoup la relation." },
-      { q: "Est-ce adapté à toutes les croyances ?", r: "Oui. Le livre respecte les convictions de chacun et se concentre sur ce qui fonctionne dans tous les couples : respect, communication, engagement et tendresse." },
-      { q: "Notre couple traverse une crise grave, cela peut-il aider ?", r: "Le livre donne des repères et des exercices utiles, mais en cas de crise profonde, un conseiller conjugal ou un professionnel est recommandé. En cas de violence, la sécurité passe avant tout." },
-      { q: "Comment je reçois le livre ?", r: "Immédiatement après le paiement, sur la page de confirmation et par e-mail." }
     ]
   }
 ];
